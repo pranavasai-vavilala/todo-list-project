@@ -1,0 +1,15 @@
+# To-Do List Application
+
+## About
+A Python Tkinter-based To-Do List application with sidebar, themes, and multiple lists.
+
+## Features
+- Add / delete / clear tasks
+- Multiple lists
+- Save/load tasks using JSON
+- Dark / Light / System themes
+- Sidebar navigation
+
+## How to Run
+```bash
+python main.py
